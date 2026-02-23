@@ -1,0 +1,9 @@
+# Build results
+bin/
+obj/
+
+# Publish output
+publish/
+out/
+
+.idea/
